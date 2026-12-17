@@ -1,0 +1,24 @@
+CARA PASANG (XAMPP)
+1. Buka XAMPP, Start Apache dan MySQL.
+2. Extract folder "portfolio" ke C:\xampp\htdocs\
+3. Buka http://localhost/phpmyadmin > tab Import > pilih database.sql > Go.
+   AMARAN: database.sql memadam jadual lama. Kalau anda dah isi data, jangan import semula.
+4. Log masuk admin di http://localhost/portfolio/admin/  (username: athirahhazel, password: 080702)
+5. Muat naik gambar profil, CV, video AI, poster dan sijil melalui tab masing-masing.
+6. Portfolio awam: http://localhost/portfolio/   (butang BM / EN untuk tukar bahasa; halaman: Utama, Tentang, Portfolio Saya, Hubungi)
+
+UPLOAD VIDEO BESAR
+XAMPP > Apache > Config > PHP (php.ini), cari dan tukar:
+  upload_max_filesize = 200M
+  post_max_size = 210M
+  max_execution_time = 300
+Simpan, kemudian Stop dan Start Apache semula.
+
+NOTA
+- Login demo sistem hanya nampak bila anda log masuk admin.
+- Kandungan BM dan English diisi berasingan dalam admin. Kalau ruang English kosong, versi BM dipaparkan.
+- Kalau letak di hosting: tukar tetapan DB dalam config.php.
+
+UPLOAD TERUS DI PAGE PORTFOLIO
+Log masuk admin dulu (localhost/portfolio/admin/). Kemudian buka Portfolio Saya > Sistem / Video / Poster / Sijil.
+Butang "+ Tambah" atau "+ Muat naik" dan butang Padam hanya nampak bila anda log masuk admin.
